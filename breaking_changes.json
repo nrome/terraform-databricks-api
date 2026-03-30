@@ -1,0 +1,10 @@
+{
+  "breaking_changes": {
+    "removed_resources": [
+      "databricks_recipient_federation_policy",
+      "databricks_share_pluginframework"
+    ],
+    "removed_attributes": [],
+    "stricter_attributes": []
+  }
+}
