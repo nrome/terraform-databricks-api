@@ -1,0 +1,36 @@
+{
+  "added": [
+    "databricks_account_federation_policy",
+    "databricks_account_setting_user_preference_v2",
+    "databricks_account_setting_v2",
+    "databricks_apps_settings_custom_template",
+    "databricks_apps_space",
+    "databricks_data_quality_monitor",
+    "databricks_data_quality_refresh",
+    "databricks_database_database_catalog",
+    "databricks_database_synced_database_table",
+    "databricks_endpoint",
+    "databricks_entity_tag_assignment",
+    "databricks_external_metadata",
+    "databricks_feature_engineering_feature",
+    "databricks_feature_engineering_kafka_config",
+    "databricks_feature_engineering_materialized_feature",
+    "databricks_materialized_features_feature_tag",
+    "databricks_online_store",
+    "databricks_policy_info",
+    "databricks_postgres_branch",
+    "databricks_postgres_endpoint",
+    "databricks_postgres_project",
+    "databricks_quality_monitor_v2",
+    "databricks_rfa_access_request_destinations",
+    "databricks_service_principal_federation_policy",
+    "databricks_tag_policy",
+    "databricks_warehouses_default_warehouse_override",
+    "databricks_workspace_entity_tag_assignment",
+    "databricks_workspace_setting_v2"
+  ],
+  "removed": [
+    "databricks_recipient_federation_policy",
+    "databricks_share_pluginframework"
+  ]
+}
